@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.2.0` (2026-10-29)
+- **Latest**: `v0.3.0` (2026-11-29)
 - **Last commit**: 2026-11-26
 - **Assets in release**: 15
 
@@ -52,38 +52,38 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 241 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 724
+- **Releases**: 21 · **Merged PRs**: 241 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 724
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 47 | 1 | 0 | 0 | 46 |
-| last60d | 2026-09-30 | 1 | 114 | 1 | 0 | 0 | 133 |
-| 90d | 2026-08-31 | 1 | 121 | 1 | 0 | 0 | 151 |
-| last180d | 2026-06-02 | 2 | 168 | 1 | 0 | 0 | 204 |
-| 360d | 2025-12-04 | 20 | 241 | 1 | 0 | 0 | 493 |
-| last720d | 2024-12-09 | 20 | 241 | 1 | 0 | 0 | 724 |
+| 30d | 2026-10-31 | 1 | 45 | 1 | 0 | 0 | 46 |
+| last60d | 2026-10-01 | 2 | 114 | 1 | 0 | 0 | 133 |
+| 90d | 2026-09-01 | 2 | 121 | 1 | 0 | 0 | 151 |
+| last180d | 2026-06-03 | 3 | 168 | 1 | 0 | 0 | 204 |
+| 360d | 2025-12-05 | 21 | 241 | 1 | 0 | 0 | 493 |
+| last720d | 2024-12-10 | 21 | 241 | 1 | 0 | 0 | 724 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/kpumuk/lazykiq/releases/download/v0.2.0/checksums.txt) | 1.2 KiB | `other` |
-| [checksums.txt.intoto.jsonl](https://github.com/kpumuk/lazykiq/releases/download/v0.2.0/checksums.txt.intoto.jsonl) | 12.4 KiB | `other` |
-| [checksums.txt.sigstore.json](https://github.com/kpumuk/lazykiq/releases/download/v0.2.0/checksums.txt.sigstore.json) | 10.0 KiB | `other` |
-| [lazykiq-0.2.0-darwin-arm64.tar.gz](https://github.com/kpumuk/lazykiq/releases/download/v0.2.0/lazykiq-0.2.0-darwin-arm64.tar.gz) | 6.1 MiB | `native/darwin/arm64` |
-| [lazykiq-0.2.0-darwin-arm64.tar.gz.sbom.json](https://github.com/kpumuk/lazykiq/releases/download/v0.2.0/lazykiq-0.2.0-darwin-arm64.tar.gz.sbom.json) | 53.0 KiB | `native/darwin/arm64` |
-| [lazykiq-0.2.0-darwin-x86_64.tar.gz](https://github.com/kpumuk/lazykiq/releases/download/v0.2.0/lazykiq-0.2.0-darwin-x86_64.tar.gz) | 6.7 MiB | `native/darwin/x64` |
-| [lazykiq-0.2.0-darwin-x86_64.tar.gz.sbom.json](https://github.com/kpumuk/lazykiq/releases/download/v0.2.0/lazykiq-0.2.0-darwin-x86_64.tar.gz.sbom.json) | 53.0 KiB | `native/darwin/x64` |
-| [lazykiq-0.2.0-linux-arm64.tar.gz](https://github.com/kpumuk/lazykiq/releases/download/v0.2.0/lazykiq-0.2.0-linux-arm64.tar.gz) | 5.9 MiB | `native/linux/arm64` |
-| [lazykiq-0.2.0-linux-arm64.tar.gz.sbom.json](https://github.com/kpumuk/lazykiq/releases/download/v0.2.0/lazykiq-0.2.0-linux-arm64.tar.gz.sbom.json) | 52.9 KiB | `native/linux/arm64` |
-| [lazykiq-0.2.0-linux-x86_64.tar.gz](https://github.com/kpumuk/lazykiq/releases/download/v0.2.0/lazykiq-0.2.0-linux-x86_64.tar.gz) | 6.6 MiB | `native/linux/x64` |
-| [lazykiq-0.2.0-linux-x86_64.tar.gz.sbom.json](https://github.com/kpumuk/lazykiq/releases/download/v0.2.0/lazykiq-0.2.0-linux-x86_64.tar.gz.sbom.json) | 53.0 KiB | `native/linux/x64` |
-| [lazykiq-0.2.0-windows-arm64.zip](https://github.com/kpumuk/lazykiq/releases/download/v0.2.0/lazykiq-0.2.0-windows-arm64.zip) | 5.9 MiB | `native/win/arm64` |
-| [lazykiq-0.2.0-windows-arm64.zip.sbom.json](https://github.com/kpumuk/lazykiq/releases/download/v0.2.0/lazykiq-0.2.0-windows-arm64.zip.sbom.json) | 54.1 KiB | `native/win/arm64` |
-| [lazykiq-0.2.0-windows-x86_64.zip](https://github.com/kpumuk/lazykiq/releases/download/v0.2.0/lazykiq-0.2.0-windows-x86_64.zip) | 6.8 MiB | `native/win/x64` |
-| [lazykiq-0.2.0-windows-x86_64.zip.sbom.json](https://github.com/kpumuk/lazykiq/releases/download/v0.2.0/lazykiq-0.2.0-windows-x86_64.zip.sbom.json) | 54.1 KiB | `native/win/x64` |
+| [checksums.txt](https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/checksums.txt) | 1.2 KiB | `other` |
+| [checksums.txt.intoto.jsonl](https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/checksums.txt.intoto.jsonl) | 12.2 KiB | `other` |
+| [checksums.txt.sigstore.json](https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/checksums.txt.sigstore.json) | 9.9 KiB | `other` |
+| [lazykiq-0.3.0-darwin-arm64.tar.gz](https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-darwin-arm64.tar.gz) | 6.3 MiB | `native/darwin/arm64` |
+| [lazykiq-0.3.0-darwin-arm64.tar.gz.sbom.json](https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-darwin-arm64.tar.gz.sbom.json) | 54.4 KiB | `native/darwin/arm64` |
+| [lazykiq-0.3.0-darwin-x86_64.tar.gz](https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-darwin-x86_64.tar.gz) | 6.9 MiB | `native/darwin/x64` |
+| [lazykiq-0.3.0-darwin-x86_64.tar.gz.sbom.json](https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-darwin-x86_64.tar.gz.sbom.json) | 54.4 KiB | `native/darwin/x64` |
+| [lazykiq-0.3.0-linux-arm64.tar.gz](https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-linux-arm64.tar.gz) | 6.0 MiB | `native/linux/arm64` |
+| [lazykiq-0.3.0-linux-arm64.tar.gz.sbom.json](https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-linux-arm64.tar.gz.sbom.json) | 54.3 KiB | `native/linux/arm64` |
+| [lazykiq-0.3.0-linux-x86_64.tar.gz](https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-linux-x86_64.tar.gz) | 6.8 MiB | `native/linux/x64` |
+| [lazykiq-0.3.0-linux-x86_64.tar.gz.sbom.json](https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-linux-x86_64.tar.gz.sbom.json) | 54.4 KiB | `native/linux/x64` |
+| [lazykiq-0.3.0-windows-arm64.zip](https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-windows-arm64.zip) | 6.1 MiB | `native/win/arm64` |
+| [lazykiq-0.3.0-windows-arm64.zip.sbom.json](https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-windows-arm64.zip.sbom.json) | 55.5 KiB | `native/win/arm64` |
+| [lazykiq-0.3.0-windows-x86_64.zip](https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-windows-x86_64.zip) | 7.0 MiB | `native/win/x64` |
+| [lazykiq-0.3.0-windows-x86_64.zip.sbom.json](https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-windows-x86_64.zip.sbom.json) | 55.5 KiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -94,4 +94,4 @@ Install metadata for lazykiq lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:02:44Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T07:52:18Z._
