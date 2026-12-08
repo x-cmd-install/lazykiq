@@ -26,11 +26,11 @@ x install lazykiq
 
 ## OpenSSF Scorecard 评分
 
-总评分: **8.4 / 10**
+总评分: **8.2 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/5 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/2 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
@@ -43,7 +43,7 @@ x install lazykiq
 ## 发布
 
 - **最新版本**: `v0.3.0` (2026-11-29)
-- **最近提交**: 2026-11-30
+- **最近提交**: 2026-12-07
 - **Release 含资产**: 15 个
 
 ## 流行度
@@ -52,18 +52,18 @@ x install lazykiq
 
 ## 累计统计
 
-- **发布数**: 21 · **已合并 PR**: 252 · **开放 PR**: 1 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 747
+- **发布数**: 21 · **已合并 PR**: 255 · **开放 PR**: 9 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 753
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 46 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 2 | 117 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 2 | 129 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 3 | 177 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 21 | 252 | 1 | 0 | 0 | 0 |
-| last720d | 2024-12-16 | 21 | 252 | 1 | 0 | 0 | 747 |
+| 30d | 2026-11-08 | 1 | 49 | 8 | 0 | 0 | 35 |
+| last60d | 2026-10-09 | 2 | 120 | 9 | 0 | 0 | 145 |
+| 90d | 2026-09-09 | 2 | 132 | 9 | 0 | 0 | 165 |
+| last180d | 2026-06-11 | 3 | 180 | 9 | 0 | 0 | 216 |
+| 360d | 2025-12-13 | 21 | 255 | 9 | 0 | 0 | 508 |
+| last720d | 2024-12-18 | 21 | 255 | 9 | 0 | 0 | 753 |
 
 ## Release 资产
 
@@ -94,4 +94,4 @@ lazykiq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:09:42Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T10:45:29Z._

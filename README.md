@@ -26,11 +26,11 @@ Total: **44,567** lines of code across **241** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.4 / 10**
+Overall score: **8.2 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/5 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/2 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.3.0` (2026-11-29)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-07
 - **Assets in release**: 15
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 252 · **Open PRs**: 1 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 747
+- **Releases**: 21 · **Merged PRs**: 255 · **Open PRs**: 9 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 753
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 46 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-07 | 2 | 117 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-07 | 2 | 129 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-09 | 3 | 177 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-11 | 21 | 252 | 1 | 0 | 0 | 0 |
-| last720d | 2024-12-16 | 21 | 252 | 1 | 0 | 0 | 747 |
+| 30d | 2026-11-08 | 1 | 49 | 8 | 0 | 0 | 35 |
+| last60d | 2026-10-09 | 2 | 120 | 9 | 0 | 0 | 145 |
+| 90d | 2026-09-09 | 2 | 132 | 9 | 0 | 0 | 165 |
+| last180d | 2026-06-11 | 3 | 180 | 9 | 0 | 0 | 216 |
+| 360d | 2025-12-13 | 21 | 255 | 9 | 0 | 0 | 508 |
+| last720d | 2024-12-18 | 21 | 255 | 9 | 0 | 0 | 753 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for lazykiq lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:09:41Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T10:45:28Z._
