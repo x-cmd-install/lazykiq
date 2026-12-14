@@ -30,7 +30,7 @@ Overall score: **8.2 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/2 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/1 approved changesets -- score normalized to 0
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.3.0` (2026-11-29)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-14
 - **Assets in release**: 15
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 255 · **Open PRs**: 9 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 753
+- **Releases**: 21 · **Merged PRs**: 260 · **Open PRs**: 10 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 763
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 34 | 8 | 0 | 0 | 30 |
-| last60d | 2026-10-14 | 2 | 115 | 9 | 0 | 0 | 133 |
-| 90d | 2026-09-14 | 2 | 130 | 9 | 0 | 0 | 161 |
-| last180d | 2026-06-16 | 3 | 179 | 9 | 0 | 0 | 216 |
-| 360d | 2025-12-18 | 21 | 255 | 9 | 0 | 0 | 491 |
-| last720d | 2024-12-23 | 21 | 255 | 9 | 0 | 0 | 753 |
+| 30d | 2026-11-14 | 1 | 39 | 9 | 0 | 0 | 35 |
+| last60d | 2026-10-15 | 2 | 120 | 10 | 0 | 0 | 138 |
+| 90d | 2026-09-15 | 2 | 135 | 10 | 0 | 0 | 166 |
+| last180d | 2026-06-17 | 3 | 184 | 10 | 0 | 0 | 221 |
+| 360d | 2025-12-19 | 21 | 260 | 10 | 0 | 0 | 496 |
+| last720d | 2024-12-24 | 21 | 260 | 10 | 0 | 0 | 763 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for lazykiq lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:05:12Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:47:15Z._
