@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1254,
       "digest": "sha256:0213a4a2daf7976432d565a40ba9c613bf2b7cc71c98fb1bdf3a15c1d812ae65",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T20:16:19Z",
       "updated_at": "2026-11-29T20:16:19Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 10187,
       "digest": "sha256:6e6e040cf5bf3f649674e634ebe94cba22280fa745da80ed00890d134ae452e8",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T20:16:19Z",
       "updated_at": "2026-11-29T20:16:19Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/checksums.txt.sigstore.json"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 7145120,
       "digest": "sha256:52dd99d881ad88a38c62b199b5bdc63377618bdeb44e78886bcf082fa834e9df",
-      "download_count": 30,
+      "download_count": 33,
       "created_at": "2026-11-29T20:16:16Z",
       "updated_at": "2026-11-29T20:16:17Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-linux-x86_64.tar.gz"
