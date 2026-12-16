@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1254,
       "digest": "sha256:0213a4a2daf7976432d565a40ba9c613bf2b7cc71c98fb1bdf3a15c1d812ae65",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-29T20:16:19Z",
       "updated_at": "2026-11-29T20:16:19Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 12536,
       "digest": "sha256:833ba663774d095dd44296d9a9b1f32a9d50a1cb46587846ebedbedf6efb60ec",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T20:16:37Z",
       "updated_at": "2026-11-29T20:16:38Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/checksums.txt.intoto.jsonl"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 10187,
       "digest": "sha256:6e6e040cf5bf3f649674e634ebe94cba22280fa745da80ed00890d134ae452e8",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-29T20:16:19Z",
       "updated_at": "2026-11-29T20:16:19Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/checksums.txt.sigstore.json"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 6594421,
       "digest": "sha256:a18b626f39ec242cf23988ae2525743acb6c688381f61ade5625174c4483863c",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-29T20:16:16Z",
       "updated_at": "2026-11-29T20:16:17Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-darwin-arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 55688,
       "digest": "sha256:3f4f165e8676d7cb64b8ca55b203abf55576f09dca516da98e85c88ad020fdde",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T20:16:18Z",
       "updated_at": "2026-11-29T20:16:18Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-darwin-arm64.tar.gz.sbom.json"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 7245205,
       "digest": "sha256:00dca1edf633b32712480a3222a2565747e9315b557270b93a32a000439b60f0",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T20:16:17Z",
       "updated_at": "2026-11-29T20:16:18Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-darwin-x86_64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 55729,
       "digest": "sha256:2adf3230a2d52f471230d83b75db7c4f39131ca7958cbc8517a279975d972466",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T20:16:18Z",
       "updated_at": "2026-11-29T20:16:19Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-darwin-x86_64.tar.gz.sbom.json"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 6331916,
       "digest": "sha256:6df58e3e64ec7a80787f3db786e427fd49a23a531ee117fd9bcbd3d2db9e271a",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-29T20:16:18Z",
       "updated_at": "2026-11-29T20:16:18Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-linux-arm64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 55647,
       "digest": "sha256:ebf6c36901d6e44623951263f6a33a2e071e718a89905940f0666e81c02295d0",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T20:16:18Z",
       "updated_at": "2026-11-29T20:16:19Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-linux-arm64.tar.gz.sbom.json"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 7145120,
       "digest": "sha256:52dd99d881ad88a38c62b199b5bdc63377618bdeb44e78886bcf082fa834e9df",
-      "download_count": 33,
+      "download_count": 35,
       "created_at": "2026-11-29T20:16:16Z",
       "updated_at": "2026-11-29T20:16:17Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-linux-x86_64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 55688,
       "digest": "sha256:a71f807e6e09f713c7ab7b1b0a57a8df63fa52aad3f14bcc642a2075a53c1223",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T20:16:18Z",
       "updated_at": "2026-11-29T20:16:18Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-linux-x86_64.tar.gz.sbom.json"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 6423488,
       "digest": "sha256:4ed729906d4cc908a6c1f9de008a29937a2f784d2f6dd763ed3f3a8ae8363ad5",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T20:16:16Z",
       "updated_at": "2026-11-29T20:16:17Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-windows-arm64.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 56840,
       "digest": "sha256:26d75b96a5183ee451609706ee852450351fcc959a1929f2d390da4d5d795089",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T20:16:17Z",
       "updated_at": "2026-11-29T20:16:18Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-windows-arm64.zip.sbom.json"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 7381599,
       "digest": "sha256:66d93aba9b242bae00f534bbf6ab701ea8a6c385f23092fc8374b2db7daefa66",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T20:16:16Z",
       "updated_at": "2026-11-29T20:16:17Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-windows-x86_64.zip"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 56882,
       "digest": "sha256:6ef44306401e7f3f054fdaadf7f3b5aac04a9cff1fadc2314cb604857393800b",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T20:16:18Z",
       "updated_at": "2026-11-29T20:16:18Z",
       "browser_download_url": "https://github.com/kpumuk/lazykiq/releases/download/v0.3.0/lazykiq-0.3.0-windows-x86_64.zip.sbom.json"
