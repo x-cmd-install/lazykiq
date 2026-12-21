@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 34 | 9 | 0 | 0 | 20 |
-| last60d | 2026-10-21 | 2 | 111 | 10 | 0 | 0 | 124 |
-| 90d | 2026-09-21 | 2 | 133 | 10 | 0 | 0 | 166 |
-| last180d | 2026-06-23 | 3 | 182 | 10 | 0 | 0 | 220 |
-| 360d | 2025-12-25 | 21 | 260 | 10 | 0 | 0 | 408 |
-| last720d | 2024-12-30 | 21 | 260 | 10 | 0 | 0 | 763 |
+| 30d | 2026-11-21 | 1 | 34 | 9 | 0 | 0 | 20 |
+| last60d | 2026-10-22 | 2 | 111 | 10 | 0 | 0 | 124 |
+| 90d | 2026-09-22 | 2 | 133 | 10 | 0 | 0 | 166 |
+| last180d | 2026-06-24 | 3 | 182 | 10 | 0 | 0 | 220 |
+| 360d | 2025-12-26 | 21 | 260 | 10 | 0 | 0 | 408 |
+| last720d | 2024-12-31 | 21 | 260 | 10 | 0 | 0 | 763 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for lazykiq lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:41:57Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:11:28Z._
