@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.3.0` (2026-11-29)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-21
 - **Assets in release**: 15
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 260 · **Open PRs**: 10 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 763
+- **Releases**: 21 · **Merged PRs**: 265 · **Open PRs**: 10 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 773
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 34 | 9 | 0 | 0 | 20 |
-| last60d | 2026-10-22 | 2 | 111 | 10 | 0 | 0 | 124 |
-| 90d | 2026-09-22 | 2 | 133 | 10 | 0 | 0 | 166 |
-| last180d | 2026-06-24 | 3 | 182 | 10 | 0 | 0 | 220 |
-| 360d | 2025-12-26 | 21 | 260 | 10 | 0 | 0 | 408 |
-| last720d | 2024-12-31 | 21 | 260 | 10 | 0 | 0 | 763 |
+| 30d | 2026-11-22 | 1 | 38 | 9 | 0 | 0 | 25 |
+| last60d | 2026-10-23 | 2 | 116 | 10 | 0 | 0 | 129 |
+| 90d | 2026-09-23 | 2 | 138 | 10 | 0 | 0 | 171 |
+| last180d | 2026-06-25 | 3 | 187 | 10 | 0 | 0 | 225 |
+| 360d | 2025-12-27 | 21 | 265 | 10 | 0 | 0 | 413 |
+| last720d | 2025-01-01 | 21 | 265 | 10 | 0 | 0 | 773 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for lazykiq lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:11:28Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:28:01Z._
