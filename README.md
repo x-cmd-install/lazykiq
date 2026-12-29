@@ -24,16 +24,6 @@ Total: **44,567** lines of code across **241** files in the top 5 languages.
 | Html | 191 | 2 | 11 | 7 |
 | JavaScript | 181 | 21 | 19 | 4 |
 
-## OpenSSF Scorecard
-
-Overall score: **8.2 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 0/1 approved changesets -- score normalized to 0
-- **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
-
 ## Source
 
 - **Upstream**: <https://github.com/kpumuk/lazykiq>
@@ -43,7 +33,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.3.0` (2026-11-29)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-28
 - **Assets in release**: 15
 
 ## Popularity
@@ -52,18 +42,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 265 · **Open PRs**: 10 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 773
+- **Releases**: 21 · **Merged PRs**: 270 · **Open PRs**: 10 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 783
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 24 | 9 | 0 | 0 | 13 |
-| last60d | 2026-10-28 | 2 | 93 | 10 | 0 | 0 | 71 |
-| 90d | 2026-09-28 | 2 | 138 | 10 | 0 | 0 | 171 |
-| last180d | 2026-06-30 | 3 | 184 | 10 | 0 | 0 | 217 |
-| 360d | 2026-01-01 | 12 | 257 | 10 | 0 | 0 | 351 |
-| last720d | 2025-01-06 | 21 | 265 | 10 | 0 | 0 | 773 |
+| 30d | 2026-11-29 | 1 | 29 | 9 | 0 | 0 | 18 |
+| last60d | 2026-10-30 | 1 | 76 | 10 | 0 | 0 | 76 |
+| 90d | 2026-09-30 | 2 | 143 | 10 | 0 | 0 | 176 |
+| last180d | 2026-07-02 | 3 | 189 | 10 | 0 | 0 | 222 |
+| 360d | 2026-01-03 | 11 | 262 | 10 | 0 | 0 | 356 |
+| last720d | 2025-01-08 | 21 | 270 | 10 | 0 | 0 | 783 |
 
 ## Release assets
 
@@ -94,4 +84,4 @@ Install metadata for lazykiq lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:26:21Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:53:36Z._

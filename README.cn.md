@@ -24,16 +24,6 @@ x install lazykiq
 | Html | 191 | 2 | 11 | 7 |
 | JavaScript | 181 | 21 | 19 | 4 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **8.2 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (0/10) — Found 0/1 approved changesets -- score normalized to 0
-- **CII-Best-Practices** (2/10) — badge detected: InProgress
-- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/kpumuk/lazykiq>
@@ -43,7 +33,7 @@ x install lazykiq
 ## 发布
 
 - **最新版本**: `v0.3.0` (2026-11-29)
-- **最近提交**: 2026-12-21
+- **最近提交**: 2026-12-28
 - **Release 含资产**: 15 个
 
 ## 流行度
@@ -52,18 +42,18 @@ x install lazykiq
 
 ## 累计统计
 
-- **发布数**: 21 · **已合并 PR**: 265 · **开放 PR**: 10 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 773
+- **发布数**: 21 · **已合并 PR**: 270 · **开放 PR**: 10 · **已关闭 issue**: 0 · **开放 issue**: 0 · **提交数**: 783
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 24 | 9 | 0 | 0 | 13 |
-| last60d | 2026-10-28 | 2 | 93 | 10 | 0 | 0 | 71 |
-| 90d | 2026-09-28 | 2 | 138 | 10 | 0 | 0 | 171 |
-| last180d | 2026-06-30 | 3 | 184 | 10 | 0 | 0 | 217 |
-| 360d | 2026-01-01 | 12 | 257 | 10 | 0 | 0 | 351 |
-| last720d | 2025-01-06 | 21 | 265 | 10 | 0 | 0 | 773 |
+| 30d | 2026-11-29 | 1 | 29 | 9 | 0 | 0 | 18 |
+| last60d | 2026-10-30 | 1 | 76 | 10 | 0 | 0 | 76 |
+| 90d | 2026-09-30 | 2 | 143 | 10 | 0 | 0 | 176 |
+| last180d | 2026-07-02 | 3 | 189 | 10 | 0 | 0 | 222 |
+| 360d | 2026-01-03 | 11 | 262 | 10 | 0 | 0 | 356 |
+| last720d | 2025-01-08 | 21 | 270 | 10 | 0 | 0 | 783 |
 
 ## Release 资产
 
@@ -94,4 +84,4 @@ lazykiq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T05:26:22Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T06:53:36Z._
