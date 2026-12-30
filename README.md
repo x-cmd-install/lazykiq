@@ -48,12 +48,12 @@ Total: **44,567** lines of code across **241** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 29 | 9 | 0 | 0 | 18 |
-| last60d | 2026-10-30 | 1 | 76 | 10 | 0 | 0 | 76 |
-| 90d | 2026-09-30 | 2 | 143 | 10 | 0 | 0 | 176 |
-| last180d | 2026-07-02 | 3 | 189 | 10 | 0 | 0 | 222 |
-| 360d | 2026-01-03 | 11 | 262 | 10 | 0 | 0 | 356 |
-| last720d | 2025-01-08 | 21 | 270 | 10 | 0 | 0 | 783 |
+| 30d | 2026-11-30 | 0 | 18 | 9 | 0 | 0 | 18 |
+| last60d | 2026-10-31 | 1 | 74 | 10 | 0 | 0 | 76 |
+| 90d | 2026-10-01 | 2 | 143 | 10 | 0 | 0 | 176 |
+| last180d | 2026-07-03 | 3 | 189 | 10 | 0 | 0 | 222 |
+| 360d | 2026-01-04 | 10 | 262 | 10 | 0 | 0 | 356 |
+| last720d | 2025-01-09 | 21 | 270 | 10 | 0 | 0 | 783 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for lazykiq lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:53:36Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T05:57:02Z._
